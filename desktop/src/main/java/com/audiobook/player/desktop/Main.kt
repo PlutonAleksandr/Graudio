@@ -25,7 +25,7 @@ fun main() {
                 container.close()
                 exitApplication()
             },
-            title = "Аудиокниги",
+            title = "Graudio",
             state = windowState,
         ) {
             window.minimumSize = Dimension(960, 640)

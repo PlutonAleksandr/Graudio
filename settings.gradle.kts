@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AudiobookPlayer"
+rootProject.name = "Graudio"
 include(":shared", ":app", ":desktop")

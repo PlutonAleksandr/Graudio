@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AudiobookPlayer</string>
+    <string name="app_name">Graudio</string>
     <string name="playback_rewind_15">-15 с</string>
     <string name="playback_forward_30">+30 с</string>
 </resources>

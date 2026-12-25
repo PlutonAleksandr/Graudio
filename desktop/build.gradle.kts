@@ -38,18 +38,18 @@ compose.desktop {
                 TargetFormat.Exe,
                 TargetFormat.Deb,
             )
-            packageName = "AudiobookPlayer"
+            packageName = "Graudio"
             packageVersion = "1.0.0"
             description = "Офлайн-плеер аудиокниг для Windows и Linux"
-            vendor = "AudiobookPlayer"
+            vendor = "Graudio"
 
             windows {
-                menuGroup = "AudiobookPlayer"
+                menuGroup = "Graudio"
                 upgradeUuid = "9a3d9c52-84c6-4f3c-9c71-6e2b4d9a1c17"
                 shortcut = true
             }
             linux {
-                packageName = "audiobook-player"
+                packageName = "graudio"
                 shortcut = true
             }
         }
