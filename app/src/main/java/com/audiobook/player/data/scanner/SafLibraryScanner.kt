@@ -261,8 +261,8 @@ class SafLibraryScanner(
             val now = clock()
             val book = Book(
                 id = bookId,
-                title = ScanFileRules.resolveFolderTitle(rootName, parsedMetadataList),
-                author = ScanFileRules.resolveFolderAuthor(parsedMetadataList),
+                title = ScanFileRules.resolveFolderTitle(rootName, parsedMetadataList.map { it.album }),
+                author = ScanFileRules.resolveFolderAuthor(parsedMetadataList.map { it.albumArtist }, parsedMetadataList.map { it.artist }),
                 rootUri = treeUri.toString(),
                 sourceType = SourceType.DIRECTORY,
                 coverPath = coverPath,

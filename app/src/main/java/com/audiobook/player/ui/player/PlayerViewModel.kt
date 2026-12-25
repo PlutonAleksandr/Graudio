@@ -224,16 +224,17 @@ class PlayerViewModel(
     ): PlayerUiState {
         val currentChapter = playerState.currentChapter
         val effectiveChapterPos = resolveChapterPosition(playerState, extra.pendingSeek)
-        val hasPrev = playerState.currentTrackId != null &&
+        val currentTrackId = playerState.currentTrackId
+        val hasPrev = currentTrackId != null &&
             timelineCalculator.previousChapter(
                 playerState.chapters,
-                playerState.currentTrackId,
+                currentTrackId,
                 playerState.currentPositionMs,
             ) != null
-        val hasNext = playerState.currentTrackId != null &&
+        val hasNext = currentTrackId != null &&
             timelineCalculator.nextChapter(
                 playerState.chapters,
-                playerState.currentTrackId,
+                currentTrackId,
                 playerState.currentPositionMs,
             ) != null
 

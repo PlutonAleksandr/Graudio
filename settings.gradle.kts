@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "AudiobookPlayer"
-include(":app")
+include(":shared", ":app")
